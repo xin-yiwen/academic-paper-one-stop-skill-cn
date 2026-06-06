@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文任务编排"
+  short_description: "建立事实锁并编排写作、翻译、润色和审查流程"
+  default_prompt: "使用“论文任务编排”分析我的任务，建立事实锁和术语锁，并选择最少但足够的论文处理模块。"
+policy:
+  allow_implicit_invocation: true

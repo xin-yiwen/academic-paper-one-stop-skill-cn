@@ -1,0 +1,38 @@
+{
+  "name": "academic-paper-one-stop-skill-cn",
+  "display_name": "学术论文一条龙",
+  "version": "2.2.0",
+  "plugin": "plugins/academic-paper-one-stop-plugin",
+  "skills": [
+    {
+      "id": "academic-paper-one-stop",
+      "display_name": "学术论文一条龙"
+    },
+    {
+      "id": "academic-paper-router",
+      "display_name": "论文任务编排"
+    },
+    {
+      "id": "academic-paper-writer",
+      "display_name": "科学论文撰写"
+    },
+    {
+      "id": "academic-paper-editor",
+      "display_name": "学术英语润色"
+    },
+    {
+      "id": "academic-paper-translator",
+      "display_name": "学术论文翻译"
+    },
+    {
+      "id": "academic-paper-auditor",
+      "display_name": "投稿前审查"
+    },
+    {
+      "id": "academic-paper-all-in-one",
+      "display_name": "学术论文大保健"
+    }
+  ],
+  "source_pdf_included": false,
+  "license": "MIT"
+}

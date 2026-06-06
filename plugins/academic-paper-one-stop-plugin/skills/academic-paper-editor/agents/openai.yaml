@@ -1,0 +1,6 @@
+interface:
+  display_name: "学术英语润色"
+  short_description: "从修辞功能、逻辑和语言三个层次修改学术英语"
+  default_prompt: "使用“学术英语润色”，先检查分节功能和信息顺序，再处理衔接、时态、语态、冠词、因果和主张强度。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "学术论文一条龙"
+  short_description: "按原书方法统筹论文撰写、润色、翻译与审查"
+  default_prompt: "使用“学术论文一条龙”，严格按目标论文观察、句子功能标注、分节建模、语言提取、应用和验证流程处理我的论文任务。"
+policy:
+  allow_implicit_invocation: true

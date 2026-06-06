@@ -1,0 +1,6 @@
+interface:
+  display_name: "投稿前审查"
+  short_description: "按分节模型审查结构、语言、数据与跨节一致性"
+  default_prompt: "使用“投稿前审查”，逐节标注功能，检查结构、时态、语态、数量、因果、模态和标题摘要与正文一致性。"
+policy:
+  allow_implicit_invocation: true

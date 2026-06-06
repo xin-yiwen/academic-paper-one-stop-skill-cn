@@ -1,0 +1,6 @@
+interface:
+  display_name: "学术论文翻译"
+  short_description: "保持事实与主张强度的中英双向学术翻译"
+  default_prompt: "使用“学术论文翻译”，先锁定术语、数字和主张强度，再按论文分节功能进行中英双向翻译。"
+policy:
+  allow_implicit_invocation: true
